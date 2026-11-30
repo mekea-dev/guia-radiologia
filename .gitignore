@@ -1,0 +1,11 @@
+# Fontes em texto claro e senhas ficam só na máquina (o repositório é público).
+src/
+senhas.json
+
+# Contexto de design e ferramentas locais.
+PRODUCT.md
+DESIGN.md
+.impeccable/
+.claude/
+node_modules/
+src-recuperado/
